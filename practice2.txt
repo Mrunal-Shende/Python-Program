@@ -1,0 +1,8 @@
+
+ Hi everyone.
+
+ We are learning file handlingI/O.
+
+ using Python.
+
+ I like programming in python.
